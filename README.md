@@ -36,7 +36,7 @@ With the pip route, activate that venv before running `phileas` commands yoursel
 
 `phileas init` is the setup wizard: it chooses where memories live, connects Phileas to Claude Code, downloads the models, and starts the background daemon. Restart Claude Code afterward so it picks up the memory tools.
 
-The MCP server is launched by its full path, so Claude Code finds it regardless of your shell environment.
+The MCP server is launched by its full path, so Claude Code finds it no matter which shell started it.
 
 ### First run
 

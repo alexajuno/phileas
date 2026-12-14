@@ -11,7 +11,7 @@ without touching the daemon, the queue, or the store.
 It talks to the same ``LLMClient`` the extraction worker uses, so what you see
 here is what the worker would write.
 
-    # Claude (needs PHILEAS_ANTHROPIC_API_KEY)
+    # Claude (needs PHILEAS_ANTHROPIC_API_KEY in the environment)
     .venv/bin/python scripts/try_extraction.py --provider anthropic --model claude-haiku-4-5-20251001
 
     # OpenAI (point --api-key-env at whatever env var holds the key)
