@@ -14,7 +14,7 @@ here is what the worker would write.
     # Claude (needs PHILEAS_ANTHROPIC_API_KEY in the environment)
     .venv/bin/python scripts/try_extraction.py --provider anthropic --model claude-haiku-4-5-20251001
 
-    # OpenAI (point --api-key-env at whatever env var holds the key)
+    # OpenAI (point --api-key-env at the env var that holds the key)
     .venv/bin/python scripts/try_extraction.py --provider openai --model gpt-4o-mini --api-key-env OPENAI_API_KEY
 
     # A local Ollama model — no key, free, offline (needs `ollama serve` + `ollama pull`)

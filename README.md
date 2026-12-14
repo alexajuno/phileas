@@ -8,6 +8,11 @@ AI conversations reset every session. Phileas is a local memory layer that any L
 - **An MCP client.** Phileas exposes its memory over MCP. The setup wizard wires it into [Claude Code](https://docs.claude.com/en/docs/claude-code) automatically; any other MCP client (a GPT or Ollama front-end, and so on) connects to `phileas serve`.
 - **A few hundred MB of disk and one download.** Phileas runs two small models locally (about 150 MB) and depends on PyTorch. The steps below keep that download lean.
 
+> Probe line 1
+> Probe line 2
+> Probe line 3
+> Probe line 4
+
 ## Installation
 
 Install with [uv](https://docs.astral.sh/uv/) (recommended):
